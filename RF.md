@@ -1,1 +1,1 @@
-RF（Random Forest，RF，随机森林）
+RF（Random Forest，随机森林）
