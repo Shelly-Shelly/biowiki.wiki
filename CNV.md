@@ -1,0 +1,1 @@
+CNV（Copy Number Variance，拷贝数变异）
