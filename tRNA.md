@@ -1,0 +1,1 @@
+tRNA（transfer Ribonucleic Acid，转运RNA）
