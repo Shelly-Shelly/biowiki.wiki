@@ -1,0 +1,1 @@
+cDNA（complementary Deoxyribonucleic Acid，互补DNA）
