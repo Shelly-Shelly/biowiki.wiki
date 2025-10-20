@@ -1,0 +1,1 @@
+lncRNA（long non-coding Ribonucleic Acid，长链非编码RNA）
