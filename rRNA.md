@@ -1,0 +1,1 @@
+rRNA（ribosomal Ribonucleic Acid，核糖体RNA）
